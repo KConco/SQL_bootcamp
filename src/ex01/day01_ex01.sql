@@ -1,4 +1,3 @@
-
 SELECT object_name
 FROM (
     SELECT name AS object_name, 1 AS sort_order
