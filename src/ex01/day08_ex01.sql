@@ -44,7 +44,7 @@ SET TRANSACTION ISOLATION LEVEL READ COMMITTED;
 SHOW TRANSACTION ISOLATION LEVEL;
 
 -- 4. Считываем текущий рейтинг 'Pizza Hut'.
--- Ожидаемый результат: например, 4.6 (или какое вы установили),
+-- Ожидаемый результат: 5,
 -- так как изменения Сессии #1 еще не зафиксированы.
 SELECT * FROM pizzeria WHERE name = 'Pizza Hut';
 
