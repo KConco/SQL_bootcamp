@@ -6,7 +6,7 @@ CREATE OR REPLACE FUNCTION fnc_person_visits_and_eats_on_date(
 RETURNS TABLE (pizzeria_name varchar) AS $$
 BEGIN
     RETURN QUERY
-    SELECT DISTINCT pz.name
+    SELECT pz.name
     FROM person p
     JOIN person_visits pv ON p.id = pv.person_id
     JOIN pizzeria pz ON pv.pizzeria_id = pz.id
